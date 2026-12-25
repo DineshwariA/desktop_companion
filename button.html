@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8">
+<style>body{margin:0;background:transparent}button{width:56px;height:56px;margin:4px;border-radius:50%;border:3px solid #5a3b28;background:#ffd97a;font-size:26px;cursor:pointer}</style>
+<button title="Call Mochi (right-click to quit)">🐾</button>
+<script>
+const b = document.querySelector('button');
+b.onclick = () => pet.send('call');
+b.oncontextmenu = () => pet.send('quit');
+</script>
